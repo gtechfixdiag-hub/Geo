@@ -1,0 +1,7 @@
+# Personal photos of the owner's wrist stay local (not pushed)
+01_Original_Assets/Photos/
+01_Original_Assets/Videos/*
+!01_Original_Assets/Videos/.gitkeep
+02_Product_Analysis/crops/
+16_Before_and_After/*.jpg
+14_Quality_Control/QC_dial_identity_comparison.png
